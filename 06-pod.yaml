@@ -7,6 +7,7 @@ metadata:
     environment: dev
     project: roboshop
 spec:
+  serviceAccountName: roboshop-secret-reader
   containers:
   - name: aws-cli
     image: amazon/aws-cli
